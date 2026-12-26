@@ -34,3 +34,6 @@
 
 - 今後の仕様書・機能一覧はここへ保存する。
 - 大きなバイナリと秘密情報は入れない。
+- [表計算アプリ_仕様書.md](spreadsheet/表計算アプリ_仕様書.md)
+- [表計算アプリ_機能一覧.md](spreadsheet/表計算アプリ_機能一覧.md)
+- 表計算アプリPDF原本: `spreadsheet/original-pdf/*.pdf.b64`（`base64 -d` で復元）
