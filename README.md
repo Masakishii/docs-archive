@@ -37,3 +37,6 @@
 - [表計算アプリ_仕様書.md](spreadsheet/表計算アプリ_仕様書.md)
 - [表計算アプリ_機能一覧.md](spreadsheet/表計算アプリ_機能一覧.md)
 - 表計算アプリPDF原本: `spreadsheet/original-pdf/*.pdf.b64`（`base64 -d` で復元）
+
+- [最近作成したアプリ_仕様と機能まとめ.md](summary/最近作成したアプリ_仕様と機能まとめ.md)（2026-12-26、Notionにも同名ページ）
+- まとめPDF原本: `summary/original-pdf/最近作成したアプリ_仕様と機能まとめ.pdf.b64`（`base64 -d` で復元）
