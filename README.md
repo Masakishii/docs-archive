@@ -40,3 +40,10 @@
 
 - [最近作成したアプリ_仕様と機能まとめ.md](summary/最近作成したアプリ_仕様と機能まとめ.md)（2026-12-26、Notionにも同名ページ）
 - まとめPDF原本: `summary/original-pdf/最近作成したアプリ_仕様と機能まとめ.pdf.b64`（`base64 -d` で復元）
+
+## 2026-12-27 更新
+
+- [wolf-memo_CADサブ_更新履歴_2026-12-27.md](updates/wolf-memo_CADサブ_更新履歴_2026-12-27.md) — wolf-memo改善4件（引出線の文字配置、選択時の画面固定、用紙境界表示、ドラッグ範囲選択）と CADサブ v11（数値指定作図、表の別ウィンドウ・単独出力、日時スタンプ段数と位置変更）
+- 更新履歴PDF原本: `updates/original-pdf/wolf-memo_CADサブ_更新履歴_2026-12-27.pdf.b64`（`base64 -d` で復元）
+- wolf-memo_仕様書／機能一覧を 2026-12-27 版へ更新。PDF原本: `ky-nippo-app/docs/original-pdf/wolf-memo_*.pdf.b64`
+- CADサブ_詳細仕様書／機能一覧を v11 版へ更新。PDF原本: `mamezu/cad-sub/docs/original-pdf/CADサブ_*.pdf.b64`
