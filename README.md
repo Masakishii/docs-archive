@@ -47,3 +47,9 @@
 - 更新履歴PDF原本: `updates/original-pdf/wolf-memo_CADサブ_更新履歴_2026-12-27.pdf.b64`（`base64 -d` で復元）
 - wolf-memo_仕様書／機能一覧を 2026-12-27 版へ更新。PDF原本: `ky-nippo-app/docs/original-pdf/wolf-memo_*.pdf.b64`
 - CADサブ_詳細仕様書／機能一覧を v11 版へ更新。PDF原本: `mamezu/cad-sub/docs/original-pdf/CADサブ_*.pdf.b64`
+
+## 2026-12-28 追加
+
+- [log-memo-v2_仕様書.md](log-memo-v2/log-memo-v2_仕様書.md) — log-memo別版 v2（ポート3012、版印 log-memo-v2-many-20261228）の仕様書。描画道具（線種20種・矢印15種・ハッチ15種・スタンプ130点・絵文字57個）、表編集、音声入力、ユーザー別ログイン、Discord投稿とAI整理の基本フローを記載
+- [log-memo-v2_機能一覧.md](log-memo-v2/log-memo-v2_機能一覧.md) — 同じ版の機能一覧（実装済み／未実装を区別）
+- log-memo-v2 PDF原本: `log-memo-v2/original-pdf/log-memo-v2_仕様書.pdf.b64` / `log-memo-v2/original-pdf/log-memo-v2_機能一覧.pdf.b64`（`base64 -d` で復元。復元検証済み）
