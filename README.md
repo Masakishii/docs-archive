@@ -69,3 +69,7 @@
 ## 2026-12-30 更新（seating-chart / 15・20・40・50席・人数指定配置）
 - [seating-chart20261230-1942_仕様書.md](seating-chart/seating-chart20261230-1942_仕様書.md) — 座席表メーカー 更新版（人数指定1〜120席自動配置・15〜50席テンプレート・コンパクト表示・A4/A3 PDF出力仕様）
 - [seating-chart20261230-1942_機能一覧.md](seating-chart/seating-chart20261230-1942_機能一覧.md) — 座席表メーカー 更新版（実装済み機能・未対応／制限事項）
+
+## 2026-12-31 更新（seating-chart / 配置ガイド・寸法・PDFプレビュー）
+- [seating-chart20261231-0401_仕様書.md](seating-chart/seating-chart20261231-0401_仕様書.md) — 座席表メーカー更新版（整列・円形配置ガイド、部屋寸法、備品と席・オブジェクト調整、カラー／白黒PDFプレビュー）
+- [seating-chart20261231-0401_機能一覧.md](seating-chart/seating-chart20261231-0401_機能一覧.md) — 同じ版の実装済み機能と制限事項
