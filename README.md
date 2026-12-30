@@ -61,3 +61,7 @@
 ## 2026-12-30 追加（simple-memo）
 - [simple-memo20261230-1647_仕様書.md](simple-memo/simple-memo20261230-1647_仕様書.md) — ブラウザ完結型の日本語メモ帳「シンプルメモ」（`.txt` 保存、`mailto:` 送信、Gmail 起動、コピー、確認付きクリア、`localStorage` 自動保存、文字数・行数表示）の仕様書
 - [simple-memo20261230-1647_機能一覧.md](simple-memo/simple-memo20261230-1647_機能一覧.md) — 同じ版の機能一覧（実装済／未対応を区別）
+
+## 2026-12-30 追加（seating-chart）
+- [seating-chart20261230-1912_仕様書.md](seating-chart/seating-chart20261230-1912_仕様書.md) — 座席表メーカー（構成・データモデル・机描画・名簿入力・配置ロジック・A4/A3 PDF出力仕様）
+- [seating-chart20261230-1912_機能一覧.md](seating-chart/seating-chart20261230-1912_機能一覧.md) — 座席表メーカー（実装済み機能・未対応／制限事項）
